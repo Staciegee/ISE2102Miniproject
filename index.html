@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Electronics Website</title>
+   <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" aria-label="brand">
+      <div class="logo" aria-hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="4" fill="white" fill-opacity="0.12"/><path d="M7 12h10M12 7v10" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h1>Electromart Techstore</h1>
+    </div>
+
+    <div class="search-wrap">
+      <div class="search" role="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M21 21l-4.35-4.35" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/><circle cx="11" cy="11" r="5" stroke="white" stroke-width="1.6" opacity="0.85"/></svg>
+        <input id="searchInput" placeholder="Search products, brands and more" aria-label="search" />
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <div class="location">
+        <span style="font-size:12px">Pickup or delivery?</span>
+        <strong>No.5 Hre Street</strong>
+      </div>
+
+      <div class="cart">
+        <button id="cartBtn" aria-label="open cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M3 3h2l1.6 9.59A2 2 0 0 0 8.55 15H19" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1" fill="white"/><circle cx="18" cy="20" r="1" fill="white"/></svg>
+        </button>
+        <div class="count" id="cartCount">0</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="pickup">
+      <div>
+        <h2>Pickup or delivery? Free contactless options available.</h2>
+        <p style="margin-top:6px;color:#475569;font-size:13px">Choose same-day pickup or shipping at checkout.</p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <a href="#new" class="btn-primary">Shop New</a>
+        <a href="#cats" class="btn-outline">See Categories</a>
+      </div>
+    </section>
+
+    <section id="new">
+      <div class="section-title">
+        <h3>New tech arrivals</h3>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="carousel" id="newCarousel">
+        <div class="card">
+  <img src="images/headphones.jpeg" alt="New product 1" loading="lazy" />
+  <div class="title">Latest Noise-Canceling Headphones</div>
+  <div class="price">$19</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/panasonic.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Smart OLED TV — 55"</div>
+  <div class="price">$199</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/cann2.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">Canon Printer</div>
+  <div class="price">$189</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/honor.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Honor cellphone</div>
+  <div class="price">$129</div>
+  <button class="buy-btn">Buy</button>
+</div>
+    </section>
+
+    <section id="cats" style="margin-top:18px">
+  <div class="section-title">
+    <h3>Shop by category</h3>
+    <a href="#">Browse all categories</a>
+  </div>
+
+  <div class="grid" id="categoryGrid">
+    
+    <div class="cat" data-name="TV & Home Theater" data-target="tv-section">
+      <div class="slide-container">
+        <img src="images/toshiba.jpeg" alt="TV category" class="slide active" />
+        <img src="images/samsungtv.jpeg" alt="TV category" class="slide" />
+        <img src="images/panasonic.jpeg" alt="TV category" class="slide" />
+      </div>
+      <p>TV & Home Theater</p>
+    </div>
+
+    <div class="cat" data-name="Headphones" data-target="laptops-section">
+      <div class="slide-container">
+
+        <img src="images/acer.jpeg" alt="Headphones category" class="slide active" />
+        <img src="images/asus.jpeg" alt="Headphones category" class="slide" />
+        <img src="images/lenovo.jpeg" alt="Headphones category" class="slide" />
+      </div>
+      <p>Laptops</p>
+    </div>
+
+    <div class="cat" data-name="Smart Home" data-target="cellphones-section">
+      <div class="slide-container">
+        <img src="images/galaxy.jpeg" alt="Smart home category" class="slide active" />
+        <img src="images/samsungA05.jpeg" alt="Smart home category" class="slide" />
+        <img src="images/mobicel.jpeg" alt="Smart home category" class="slide" />
+      </div>
+      <p>Cellphones</p>
+    </div>
+
+    <div class="cat" data-name="Wearables" data-target="printers-section">
+      <div class="slide-container">
+        <img src="images/cann2.jpeg" alt = "Wearables category" class="slide active" />
+        <img src="images/canon1.jpeg" alt="Wearables category" class="slide" />
+        <img src="images/hpdesk.jpeg" alt="Wearables category" class="slide" />
+        <img src="images/Laserjet.jpeg" alt="Wearables category" class="slide" />
+      </div>
+      <p>Printers</p>
+    </div>
+
+    <div class="cat" data-name="Gaming" data-target="accessories-section">
+      <div class="slide-container">
+        <img src="images/headphones.jpeg" alt="Gaming category" class="slide active" />
+        <img src="images/flashdrive.jpeg" alt="Gaming category" class="slide" />
+        <img src="images/hpmouse.jpeg" alt="Gaming category" class="slide" />
+      </div>
+      <p>Other Accessories</p>
+    </div>
+
+  </div>
+</section>
+
+     <section id="tv-section">
+      <div class="section-title">
+        <h3>TV & Home theatre</h3>
+      </div>
+
+      <div class="carousel" id="newCarousel">
+        <div class="card">
+          <img src="images/samsungtv.jpeg" alt="New product 1" loading="lazy" />
+          <div class="title">Samsung 50" TV</div>
+          <div class="price">$1199</div>
+          <button class="buy-btn">Buy</button>
+        </div>
+
+<div class="card">
+  <img src="images/sonytv.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Sony Bravia 3 50"</div>
+  <div class="price">$699</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/phillips.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">Phillips 32" HD</div>
+  <div class="price">$489</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/toshiba.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Toshiba 43"</div>
+  <div class="price">$129</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/eccotv.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">ECCO 40" LED TV</div>
+  <div class="price">$699</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/hisense.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title"> Hisense 50" </div>
+  <div class="price">$89</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/panasonic.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Panasonic 48" LED TV</div>
+  <div class="price">$129</div>
+  <button class="buy-btn">Buy</button>
+</div>
+    </section>
+
+<section id="laptops-section">
+      <div class="section-title">
+        <h3>Laptops</h3>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="carousel" id="newCarousel">
+        <div class="card">
+  <img src="images/acer.jpeg" alt="New product 1" loading="lazy" />
+  <div class="title">Acer Chromebook 315</div>
+  <div class="price">$299</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/asus.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Asus Notebook</div>
+  <div class="price">$309</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/hppavilion.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">HP Pavilion Laptop</div>
+  <div class="price">$489</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/delllatitude.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Dell Latitude 3480 </div>
+  <div class="price">$329</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/lenovo.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Lenovo Ideapad</div>
+  <div class="price">$699</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/hplaptop.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">HP G9 Series</div>
+  <div class="price">$589</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/laptoppng1.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Samsung Galaxy Book 4</div>
+  <div class="price">$1329</div>
+  <button class="buy-btn">Buy</button>
+</div>
+    </section>
+
+<section id="cellphones-section">
+      <div class="section-title">
+        <h3>Cellphones</h3>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="carousel" id="newCarousel">
+        <div class="card">
+  <img src="images/mobicel.jpeg" alt="New product 1" loading="lazy" />
+  <div class="title">Mobicel IX</div>
+  <div class="price">$79</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/samsungA05.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Samsung A05</div>
+  <div class="price">$109</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/galaxy.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">Samsung Galaxy A55 5G</div>
+  <div class="price">$89</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/S24.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Samsung S24 ULTRA</div>
+  <div class="price">$309</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/oppo.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">OPPO 15S</div>
+  <div class="price">$99</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/itel.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">Itel S32</div>
+  <div class="price">$89</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/honor.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">Honor X6A</div>
+  <div class="price">$129</div>
+  <button class="buy-btn">Buy</button>
+</div>
+    </section>
+
+<section id="printers-section">
+      <div class="section-title">
+        <h3>Printers</h3>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="carousel" id="newCarousel">
+        <div class="card">
+  <img src="images/canon1.jpeg" alt="New product 1" loading="lazy" />
+  <div class="title">Canon PXMA TS700 Series</div>
+  <div class="price">$199</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/cann2.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Canon MG2020 Series</div>
+  <div class="price">$209</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/hpdesk.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">HP Deskjet T20</div>
+  <div class="price">$89</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/Laserjet.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">HP Laserjet Printer</div>
+  <div class="price">$129</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/envy.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">HP Envy 4520</div>
+  <div class="price">$69</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+</section>
+
+
+<section id="accessories-section">
+      <div class="section-title">
+        <h3>Other Accessories</h3>
+        <a href="#">See all</a>
+      </div>
+
+      <div class="carousel" id="newCarousel">
+        <div class="card">
+  <img src="images/hpmouse.jpeg" alt="New product 1" loading="lazy" />
+  <div class="title">HP Mouse</div>
+  <div class="price">$5</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/keyboard.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Keyboard</div>
+  <div class="price">$10</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/headphones.jpeg" alt="New product 3" loading="lazy" />
+  <div class="title">Portable Bluetooth Speaker</div>
+  <div class="price">$19</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/flashdrive.jpeg" alt="New product 4" loading="lazy" />
+  <div class="title">32GB Flashdrive</div>
+  <div class="price">$8</div>
+  <button class="buy-btn">Buy</button>
+</div>
+
+<div class="card">
+  <img src="images/smartwatch.jpeg" alt="New product 2" loading="lazy" />
+  <div class="title">Waterprof Smartwatch</div>
+  <div class="price">$39</div>
+  <button class="buy-btn">Buy</button>
+</div>
+    </section>
+
+    <footer>
+      <p>© 2025 Electromart TechStore. All rights reserved. Contact us at (242- 678 425)</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
